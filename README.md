@@ -21,7 +21,9 @@ Al investigar un problema o evaluar un cambio, considero cómo interactúan el c
 - **Versionado y mejora del flujo de desarrollo.** Puse en marcha un servidor GitLab on premise, implementé Git Flow e impulsé la transición del desarrollo centralizado a entornos locales. He administrado repositorios y usado PowerShell para auditar cambios entre ramas.
 - **Formación y acompañamiento técnico.** He formado a nuevos integrantes del equipo y servido como referente para analizar incidencias, revisar cambios y orientar decisiones técnicas.
 
-En mi máster en Dirección de Proyectos me especialicé en metodologías ágiles y estudié distintos enfoques y herramientas de gestión. Entre ellos, Scrum y Extreme Programming (XP), además de herramientas para gestionar el flujo de trabajo, como Kanban.
+## 🎓 Formación académica
+
+Soy ingeniero de ejecución en Computación e Informática y tengo un máster en Dirección de Proyectos, con especialización en metodologías ágiles. Durante el máster estudié distintos enfoques y herramientas de gestión, como Scrum, Extreme Programming (XP) y Kanban.
 
 ## 🧩 Proyectos personales
 
@@ -35,6 +37,6 @@ En mi máster en Dirección de Proyectos me especialicé en metodologías ágile
 
 ## 🎮 Fuera del trabajo
 
-Disfruto los videojuegos de distintos géneros, los juegos de cartas y el anime. Colecciono maquetas (*plamo*) de Gundam, Digimon, Star Wars y Dragon Ball. Me gustaría aprender a personalizarlas mediante el ajuste y la modificación de piezas, la creación de líneas de panel, el uso de láminas de plástico y sobrantes de runners, y la pintura.
+Disfruto los videojuegos de distintos géneros, los juegos de cartas y el anime. Colecciono maquetas (*plamo*) de Gundam, Digimon, Star Wars y Dragon Ball. Me interesa aprender a modificar y pintar estas maquetas para darles un estilo propio.
 
 En electrónica, estoy practicando soldadura. Mi siguiente objetivo es aprender a diagnosticar una falla, repararla y comprobar el resultado.
