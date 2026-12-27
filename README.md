@@ -6,32 +6,35 @@
 **Competencias**\
 ![Análisis de impacto](https://img.shields.io/badge/An%C3%A1lisis%20de%20impacto-38586B?style=flat) ![Diagnóstico en producción](https://img.shields.io/badge/Diagn%C3%B3stico%20en%20producci%C3%B3n-38586B?style=flat) ![QA funcional](https://img.shields.io/badge/QA%20funcional-38586B?style=flat) ![Modernización de sistemas](https://img.shields.io/badge/Modernizaci%C3%B3n%20de%20sistemas-38586B?style=flat) ![Entornos reproducibles](https://img.shields.io/badge/Entornos%20reproducibles-38586B?style=flat) ![Auditoría de cambios](https://img.shields.io/badge/Auditor%C3%ADa%20de%20cambios-38586B?style=flat) ![Acompañamiento técnico](https://img.shields.io/badge/Acompa%C3%B1amiento%20t%C3%A9cnico-38586B?style=flat)
 
-Soy ingeniero en informática de Chile. Llevo más de una década desarrollando y manteniendo aplicaciones web.
+Soy ingeniero en informática de Chile, con más de una década de experiencia en desarrollo, mantenimiento y evolución de aplicaciones web. Mi trabajo combina desarrollo, diagnóstico de incidencias, mejora del rendimiento y revisión técnica de cambios.
 
-Cuando investigo una incidencia, reviso cómo interactúan el código, la base de datos, las integraciones y el entorno de ejecución. Antes de aplicar un cambio, identifico qué otras piezas podrían verse afectadas y qué pruebas permitirían verificar la solución.
+He impulsado mejoras en las prácticas y los entornos de desarrollo, y he formado a nuevos integrantes como referente técnico del equipo. Me interesa mejorar tanto los sistemas como la forma en que los desarrollamos y mantenemos.
+
+Al investigar un problema o evaluar un cambio, considero cómo interactúan el código, los datos, las integraciones y el entorno de ejecución. Identifico las piezas que podrían verse afectadas y las pruebas necesarias para verificar el resultado.
 
 ## 🛠️ Experiencia técnica
 
-- **Desarrollo y soporte web.** Mantengo aplicaciones en PHP y JavaScript, diagnostico incidencias en producción y optimizo consultas SQL en Oracle.
-- **QA y calidad de código.** He realizado pruebas funcionales manuales para validar cambios en aplicaciones web y he usado SonarQube para revisar hallazgos de análisis estático.
+- **Desarrollo, soporte y rendimiento.** Desarrollo y mantengo aplicaciones en PHP y JavaScript, diagnostico incidencias en producción y trabajo en mejoras de rendimiento del frontend, el backend y las consultas SQL en Oracle, incluyendo la revisión de índices y planes de ejecución.
+- **QA y calidad de código.** He realizado revisiones técnicas y pruebas funcionales manuales antes del despliegue de cambios, evaluando su impacto y los riesgos para la estabilidad de las aplicaciones. También he usado SonarQube para revisar hallazgos de análisis estático.
 - **Modernización de aplicaciones.** En una migración de PHP, analicé la compatibilidad con PHP_CodeSniffer y PHPCompatibility, preparé refactorizaciones con Rector y revisé los hallazgos en reportes de compatibilidad. También evalué la extracción de servicios desde un monolito.
-- **Entornos de desarrollo.** He montado entornos locales con Linux, Docker y Docker Compose para ejecutar distintas versiones de PHP en paralelo y validar la conexión a Oracle mediante OCI8.
-- **Versionado y colaboración técnica.** He administrado repositorios y flujos Git Flow en GitLab, usado PowerShell para auditar cambios entre ramas y acompañado la incorporación de otros desarrolladores al equipo.
+- **Entornos de desarrollo.** He montado entornos locales con Linux, Docker y Docker Compose para ejecutar distintas versiones de PHP en paralelo y validar la conexión a Oracle mediante OCI8. Estos entornos permiten contrastar el comportamiento de los cambios entre versiones, buscando conservar la compatibilidad con el entorno anterior durante una actualización progresiva.
+- **Versionado y mejora del flujo de desarrollo.** Puse en marcha un servidor GitLab on premise, implementé Git Flow e impulsé la transición del desarrollo centralizado a entornos locales. He administrado repositorios y usado PowerShell para auditar cambios entre ramas.
+- **Formación y acompañamiento técnico.** He formado a nuevos integrantes del equipo y servido como referente para analizar incidencias, revisar cambios y orientar decisiones técnicas.
 
-En mi máster en Dirección de Proyectos me especialicé en metodologías ágiles. Estudié Scrum y Extreme Programming (XP), y el uso de Kanban para gestionar el flujo de trabajo.
+En mi máster en Dirección de Proyectos me especialicé en metodologías ágiles y estudié distintos enfoques y herramientas de gestión. Entre ellos, Scrum y Extreme Programming (XP), además de herramientas para gestionar el flujo de trabajo, como Kanban.
 
 ## 🧩 Proyectos personales
 
 - **Contador Star Realms.** Estoy diseñando una app Android para llevar la autoridad (los puntos de vida) en partidas físicas. La primera versión está pensada para dos jugadores en un mismo teléfono, con una ampliación prevista para partidas de cuatro y seis.
-- **DevEcosystem.** Estoy diseñando un entorno de desarrollo reproducible para retomar el trabajo entre el PC y una tablet Android. En la tablet ya he probado Git y SSH en Alpine Linux con PRoot.
+- **DevEcosystem.** Estoy construyendo una base de desarrollo reproducible y portable para PC y notebook, con una tablet Android como complemento. En Android ya validé una configuración de Git y SSH sobre Alpine Linux con PRoot y documenté cómo reproducirla. El proyecto busca facilitar la continuidad del trabajo entre dispositivos; el traslado de cambios Git pendientes de commit está en diseño.
 
 ## 🌱 Qué estoy aprendiendo
 
 - **Android nativo.** Kotlin y Jetpack Compose para el contador de Star Realms.
-- **IA aplicada al desarrollo.** Experimento con modelos locales usando Ollama y Continue. También exploro cómo organizar el contexto y las fuentes de un asistente especializado para que sus respuestas sean más fáciles de verificar.
+- **IA aplicada al desarrollo.** Experimento con modelos locales mediante Ollama y exploro flujos de colaboración con asistentes especializados. Trabajo en la definición de roles, la organización del contexto y las fuentes, y la continuidad de las decisiones para obtener respuestas verificables y mantener bajo mi revisión los cambios propuestos.
 
 ## 🎮 Fuera del trabajo
 
-Disfruto los videojuegos de distintos géneros, los juegos de cartas y el anime. Colecciono maquetas (*plamo*) de Gundam, Digimon, Star Wars y Dragon Ball. Ya he armado varias y me gustaría aprender a personalizarlas.
+Disfruto los videojuegos de distintos géneros, los juegos de cartas y el anime. Colecciono maquetas (*plamo*) de Gundam, Digimon, Star Wars y Dragon Ball. Me gustaría aprender a personalizarlas mediante el ajuste y la modificación de piezas, la creación de líneas de panel, el uso de láminas de plástico y sobrantes de runners, y la pintura.
 
 En electrónica, estoy practicando soldadura. Mi siguiente objetivo es aprender a diagnosticar una falla, repararla y comprobar el resultado.
